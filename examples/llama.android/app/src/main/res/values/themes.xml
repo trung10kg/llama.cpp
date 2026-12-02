@@ -2,8 +2,16 @@
 <resources>
 
     <style name="Base.Theme.AiChatSample" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimary">@color/chat_accent</item>
+        <item name="colorOnPrimary">@color/chat_on_accent</item>
+        <item name="colorSurface">@color/chat_bg</item>
+        <item name="colorOnSurface">@color/chat_text</item>
+        <item name="android:colorBackground">@color/chat_bg</item>
+        <item name="android:windowBackground">@color/chat_bg</item>
+        <item name="android:textColorPrimary">@color/chat_text</item>
+        <item name="android:textColorSecondary">@color/chat_text_secondary</item>
+        <item name="android:textColorHint">@color/chat_text_secondary</item>
+        <item name="colorControlNormal">@color/chat_text</item>
     </style>
 
     <style name="Theme.AiChatSample" parent="Base.Theme.AiChatSample" />

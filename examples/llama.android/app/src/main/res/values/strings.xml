@@ -1,3 +1,39 @@
 <resources>
-    <string name="app_name">AI Chat basic sample</string>
+    <string name="app_name">Qwen Offline</string>
+
+    <string name="title_default">Qwen Offline</string>
+    <string name="status_no_model">Chưa nạp model</string>
+    <string name="status_reading">Đang đọc model…</string>
+    <string name="status_copying">Đang chép model… %1$d%%</string>
+    <string name="status_loading">Đang nạp model…</string>
+    <string name="status_resetting">Đang làm mới cuộc trò chuyện…</string>
+    <string name="status_ready">%1$s · offline</string>
+
+    <string name="empty_headline">Tôi có thể giúp gì cho bạn?</string>
+    <string name="empty_hint_pick">Chọn một file model GGUF trên máy để bắt đầu.</string>
+    <string name="btn_pick_model">Chọn model</string>
+
+    <string name="input_hint">Hỏi bất kỳ điều gì</string>
+    <string name="input_hint_no_model">Hãy chọn model trước</string>
+    <string name="think_toggle">Suy nghĩ</string>
+    <string name="disclaimer">Chạy offline trên máy · Model có thể trả lời sai.</string>
+
+    <string name="think_running">Đang suy nghĩ…</string>
+    <string name="think_done">Đã suy nghĩ</string>
+
+    <string name="cd_new_chat">Cuộc trò chuyện mới</string>
+    <string name="cd_pick_model">Đổi model</string>
+    <string name="cd_send">Gửi</string>
+    <string name="cd_stop">Dừng</string>
+    <string name="cd_copy">Sao chép</string>
+
+    <string name="toast_copied">Đã sao chép</string>
+    <string name="toast_not_gguf">File này không phải model GGUF hợp lệ</string>
+    <string name="toast_load_failed">Không nạp được model: %1$s</string>
+    <string name="toast_generation_failed">Lỗi khi sinh câu trả lời</string>
+
+    <string name="suggest_1">Giải thích lượng tử hóa model AI một cách dễ hiểu</string>
+    <string name="suggest_2">Viết email xin nghỉ phép 2 ngày</string>
+    <string name="suggest_3">Tóm tắt ngắn về Truyện Kiều</string>
+    <string name="suggest_4">Lập kế hoạch học tiếng Anh trong 1 tháng</string>
 </resources>

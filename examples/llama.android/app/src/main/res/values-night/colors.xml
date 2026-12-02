@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Chat UI tokens (dark) -->
+    <color name="chat_bg">#212121</color>
+    <color name="chat_surface">#303030</color>
+    <color name="chat_text">#ECECEC</color>
+    <color name="chat_text_secondary">#ABABAB</color>
+    <color name="chat_border">#3C3C3C</color>
+    <color name="chat_accent">#ECECEC</color>
+    <color name="chat_on_accent">#0D0D0D</color>
+    <color name="chat_disabled">#4A4A4A</color>
+    <color name="chat_chip_selected">#3F3F3F</color>
+    <color name="chat_think_bar">#4A4A4A</color>
+    <color name="chat_code_bg">#2A2A2A</color>
+</resources>
